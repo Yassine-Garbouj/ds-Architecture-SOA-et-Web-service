@@ -1,0 +1,20 @@
+{
+  "name": "licorne",
+  "version": "1.0.0",
+  "description": "Licorne - boutique en ligne MERN (MongoDB, Express, React, Node)",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && npm install --prefix backend && npm install --prefix frontend",
+    "server": "npm run dev --prefix backend",
+    "client": "npm start --prefix frontend",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "start": "npm start --prefix backend",
+    "build": "npm run build --prefix frontend",
+    "data:import": "npm run data:import --prefix backend",
+    "data:destroy": "npm run data:destroy --prefix backend"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^10.0.7"
+  }
+}
